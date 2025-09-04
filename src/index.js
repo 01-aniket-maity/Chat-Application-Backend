@@ -1,6 +1,6 @@
 import express from "express";
 import dotenv from "dotenv";
-import cors from "cors"; // <-- ✅ Add this
+import cors from "cors"; 
 import cookieParser from "cookie-parser";
 import authRoutes from "./routes/auth.route.js";
 import messageRoutes from "./routes/message.route.js";
@@ -11,7 +11,6 @@ const PORT = process.env.PORT;
 
 const app = express();
 
-// ✅ Enable CORS for frontend on localhost
 app.use(cors({
   origin: "http://localhost:5173",
   credentials: true

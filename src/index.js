@@ -11,7 +11,7 @@ const PORT = process.env.PORT;
 
 const app = express();
 
-// ✅ Enable CORS for frontend on localhost:5173
+// ✅ Enable CORS for frontend on localhost
 app.use(cors({
   origin: "http://localhost:5173",
   credentials: true
